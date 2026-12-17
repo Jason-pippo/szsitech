@@ -12,28 +12,149 @@
       background: #f7f8f6;
     }
     main {
-      max-width: 720px;
-      margin: 72px auto;
-      padding: 40px 36px;
+      max-width: 960px;
+      margin: 48px auto;
+      padding: 40px 44px 36px;
       background: #fff;
       border-top: 6px solid #0f6b5c;
     }
-    h1 {
-      margin: 0 0 28px;
-      font-size: 28px;
-      line-height: 1.3;
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.3; }
+    .tagline { margin: 0; color: #52606d; font-size: 14px; }
+    header { padding-bottom: 22px; border-bottom: 1px solid #e4e7eb; }
+
+    .product {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      padding: 36px 0 28px;
     }
-    p { margin: 0 0 14px; line-height: 1.6; }
-    .label { color: #52606d; font-size: 14px; margin-bottom: 4px; }
+    .product-info { flex: 1; }
+    .product-name {
+      margin: 0;
+      font-size: 72px;
+      line-height: 1;
+      color: #0f6b5c;
+      letter-spacing: 1px;
+    }
+    .product-img { flex: 0 0 300px; text-align: center; }
+    .product-img img { width: 280px; height: auto; }
+
+    .highlights {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      padding: 22px 0 30px;
+      border-top: 1px solid #e4e7eb;
+      border-bottom: 1px solid #e4e7eb;
+      text-align: center;
+    }
+    .hl { flex: 1; }
+    .hl .icon {
+      width: 56px; height: 56px;
+      margin: 0 auto 10px;
+      border: 2px solid #0f6b5c;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hl .icon svg { width: 30px; height: 30px; stroke: #0f6b5c; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .hl p { margin: 0; font-size: 15px; line-height: 1.45; }
+    .hl p::before { content: "\25CF"; color: #0f6b5c; font-size: 9px; vertical-align: middle; margin-right: 6px; }
+
+    h2 { margin: 32px 0 14px; font-size: 20px; color: #0f6b5c; }
+    table.specs { width: 100%; border-collapse: collapse; font-size: 15px; }
+    table.specs th, table.specs td {
+      text-align: left;
+      vertical-align: top;
+      padding: 9px 8px;
+      border-bottom: 1px dotted #b8c2cc;
+      line-height: 1.5;
+    }
+    table.specs th {
+      width: 230px;
+      color: #0f6b5c;
+      font-weight: bold;
+      border-bottom: 1px solid #0f6b5c;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 22px;
+      border-top: 1px solid #e4e7eb;
+      font-size: 14px;
+    }
+    footer p { margin: 0 0 6px; line-height: 1.6; }
+    .label { color: #52606d; font-size: 13px; margin-bottom: 2px !important; }
+    a { color: #0f6b5c; }
+
+    @media (max-width: 720px) {
+      main { margin: 16px; padding: 28px 20px; }
+      .product { flex-direction: column-reverse; gap: 20px; }
+      .highlights { flex-direction: column; }
+      table.specs th { width: 40%; }
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>SinoTech Innovations (Shenzhen) Co., Ltd.</h1>
-    <p class="label">Address</p>
-    <p>102, Building 2, Shuimu Lanshan, No. 2 Meidong 3rd Road, Hanling Community, Meilin Street, Futian District, Shenzhen, Guangdong, China 518000</p>
-    <p class="label">Email</p>
-    <p><a href="mailto:Anna@szsitech.com">Anna@szsitech.com</a></p>
+    <header>
+      <h1>SinoTech Innovations (Shenzhen) Co., Ltd.</h1>
+    </header>
+
+    <section class="product">
+      <div class="product-info">
+        <p class="product-name">G5</p>
+      </div>
+      <div class="product-img">
+        <img src="g5-front.jpg" alt="G5, front view">
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="hl">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 10v4M10 14h.01M 9 10v4M13 10v4"/><path d="M22 10v4"/></svg></div>
+        <p>2600mAh Removable<br>Lithium Battery</p>
+      </div>
+      <div class="hl">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="18.5" r="1"/></svg></div>
+        <p>4G-Cat1<br>2.4G WiFi</p>
+      </div>
+      <div class="hl">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M 9 6h6v5H9z"/><path d="M10 14h.01M 9 14h.01M12 14h.01M14.5 14h.01M10 14h.01M 9 17h.01M12 17h.01M14.5 17h.01"/></svg></div>
+        <p>2.4 inch TFT Screen (320*240)<br>Resistive Touch Screen</p>
+      </div>
+    </section>
+
+    <h2>Specifications</h2>
+    <table class="specs">
+      <tr><th>Processor</th><td>32-bit RISC security processor</td></tr>
+      <tr><th>OS</th><td>Free-Rtos</td></tr>
+      <tr><th>Memory</th><td>3.25 MB RAM<br>4MB / 8 MB / 16 MB Flash</td></tr>
+      <tr><th>Display</th><td>2.4 inch TFT screen (320*240)<br>Resistive touch screen, support electronic signature</td></tr>
+      <tr><th>Magnetic Card Reader</th><td>Support 2/3 tracks, support two-way card swiping, comply with ISO7810, 7811, 7813 specifications</td></tr>
+      <tr><th>ICC Reader</th><td>Comply with ISO 7816<br>ICC 1.8V, 3.3V, 5V</td></tr>
+      <tr><th>Contactless ICC Reader</th><td>Comply with ISO14443 A&amp;B specifications</td></tr>
+      <tr><th>Printer</th><td>Built-in high-speed thermal printer, paper width 58mm, outer diameter 40mm</td></tr>
+      <tr><th>Physical Keypad</th><td>10 alphanumeric key; 6 functional key (&ldquo;OK&rdquo; &ldquo;Cancel&rdquo; &ldquo;Clear&rdquo; &ldquo;&uarr;&rdquo; &ldquo;&darr;&rdquo; &ldquo;FUNC&rdquo;); 1 power key</td></tr>
+      <tr><th>Communication</th><td>4G-Cat1<br>LTE-FDD: B1/B3/B5/B7/B8/B28<br>LTE-TDD: B38/B40/B41</td></tr>
+      <tr><th>WiFi</th><td>2.4G WiFi</td></tr>
+      <tr><th>SIM Card Slot</th><td>1</td></tr>
+      <tr><th>PSAM Card Slot</th><td>1</td></tr>
+      <tr><th>Scanner</th><td>1 (300,000-pixel camera)</td></tr>
+      <tr><th>Peripheral Ports</th><td>Type C *1</td></tr>
+      <tr><th>Audio</th><td>Built-in buzzer</td></tr>
+      <tr><th>Battery</th><td>Built-in 2600mAh removable rechargeable lithium battery</td></tr>
+      <tr><th>Adapter</th><td>DC 5V/1A</td></tr>
+      <tr><th>Physical</th><td>165*78*56 mm, 320g</td></tr>
+      <tr><th>Environment</th><td>Operating temperature: 0&#8451;&ndash;50&#8451;<br>Storage temperature: -20&#8451;&ndash;60&#8451;<br>Relative humidity: 10%&ndash;90% (Non-condensing)</td></tr>
+      <tr><th>Certifications</th><td>PCI PTS 7.0<br>EMV Level 1<br>EMV Level 2<br>EMV CLS Level 1</td></tr>
+    </table>
+
+    <footer>
+      <p class="label">Address</p>
+      <p>102, Building 2, Shuimu Lanshan, No. 2 Meidong 3rd Road, Hanling Community, Meilin Street, Futian District, Shenzhen, Guangdong, China 518000</p>
+      <p class="label">Email</p>
+      <p><a href="mailto:Anna@szsitech.com">Anna@szsitech.com</a></p>
+    </footer>
   </main>
 </body>
 </html>
